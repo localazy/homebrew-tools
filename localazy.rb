@@ -3,11 +3,11 @@ class Localazy < Formula
   homepage "https://localazy.com"
 
   if Hardware::CPU.arm?
-    url "https://dist.localazy.com/macosArm64/macos-v2.0.12.tar.gz"
-    sha256 "1f2dc0ce75bdcc078c55a04bf5435eeedc0404125b9cff72c5452eb520655ae9"
+    url "https://dist.localazy.com/macosArm64/macos-v2.0.13.tar.gz"
+    sha256 "3231b2730eae75c30ecf5bdb423e6a679b6a1b1923d01c001f5fdcde1246da3a"
   elsif Hardware::CPU.intel?
-    url "https://dist.localazy.com/macos/macos-v2.0.12.tar.gz"
-    sha256 "d6d0266d94d3ccddbe1ccb483d6a7cbe09e5f82b9668bb9b8a916f93933fb9a5"
+    url "https://dist.localazy.com/macos/macos-v2.0.13.tar.gz"
+    sha256 ""
   end
 
   depends_on "curl"
